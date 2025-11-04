@@ -1,0 +1,14 @@
+Assignment 4.3 Answers:
+Question: What does this plot show? What are some conclusions you can draw from it?
+Answer: This histogram shows the distrubution of flipper length in the seaborn dataset called penguins. It will
+show how many penguins were measured to have a certain size of flipper length and the distrubutions of the samples.
+What I can conclude from this graph is that most penguins in this dataset have flipper length around 190-195 mm. 
+This dataset seem to contain flipper length from ~ 170 - 230 mm and seem to be rather gaussian distrubuted
+(slightly pushed to the left) around 190-195 mm, it seem like pengiuns with flipper length around 200-210 mm 
+are quite rare in this dataset. 
+
+Question: What happens if you vary the amount of bins in the plot? Why?
+Answer: If the bin amount changes, the presented distrubution of the data will also change. This occurs due to each
+bin in a histogram represent a certain value interval e.g 190-195. The more bins we include, the smaller interval
+each bin have. The fewer bins included, the bigger interval the bins have.
+

@@ -1,0 +1,27 @@
+Assignment 4.4
+Question: What do you see? Which chromosome(s) has the largest CNV interval? 
+Which chromosome(s) has the smallest interval? 
+Do the intervals add up with the numbers in the dataframe you used for the plot?
+Answer: From the violinplot, Chromosome 22 has the largest CNV interval seen by the longest elongated "whiskers", 
+chromosomes 2, 3, 4, 7, 8, 9, 10, 13, 15, 16, 17, 18, 21, and X has the lowest intervals, seeing how all of them 
+basically look like a straight line. 
+The intervals seem to not add up to the ones found in the dataframe, looking at chromosome 22, the lowest value
+in the dataframe that I could find is -2, but in the violinplot, the "whisker" extends a little further than -2.
+The same can be seen in the upper intervals to, the highets value in the dataframe I could find is 2 but in the 
+violinplot, the "whisker" extends to more than 3.
+
+Question: Check the axes and labels. Is there something that could be changed to improve the plot?
+Answer: We could change the order of the chromosomes in the x-axis, presenting them in numerical order for a better visual. 
+Maybe also see if we can change the values of the differnt chromosomes so that the interval presented in the figure
+match the values of the dataframe.
+
+OBS! The mod_violin function seem to work somethimes, if you run the print(df.to_string()), command (line20), you can see
+that the chromosomes are numerically soreted and X being at the bottom. However, it seem like when plotting the figure
+sometimes it sort the chromosomes numerically and somethimes it does not. Tried to use the plt.close() command on the
+initial_violin() function, since it seems like matplotlib like to save the figure somehow and that is maybe why it 
+takes the order of the X-axis from the the first created plot. Anyhow, I have included a figure of how the numerical
+order plot looks like in the same folder!
+
+Line 15 and 16 in the python script have some form of hard-coding, however, I could not figure out another way of doing
+this. I do understand that this will only work for the dataset used for this assignment, since not all non-numerical
+values in different dataframes and columns will be "X". 
